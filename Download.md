@@ -1,28 +1,28 @@
-## Библиотека состоит из следующих основных модулей:
+## The library consists of the following main modules:
 
-- `admiral-resources` - иконки и шритфы
-- `admiral-themes` - механизм темизации на базе `Android View` / `XML`
-- `admiral-themes-compose` - механизм темизации для `Compose`
-- `admiral-uikit` - UI компоненты на базе `Android View` / `XML`
-- `admiral-uikit-compose` - UI компоненты для `Compose`
-- `admiral-uikit-common` - классы и extension-методы общие для модулей `admiral-uikit` и `admiral-uikit-compose`
+- `admiral-resources` - icons and fonts
+- `admiral-themes` - theming mechanism based on `Android View` / `XML`
+- `admiral-themes-compose` - theming mechanism for `Compose`
+- `admiral-uikit` - UI components based on `Android View` / `XML`
+- `admiral-uikit-compose` - UI components for `Compose`
+- `admiral-uikit-common` - classes and extension methods common to `admiral-uikit` and `admiral-uikit-compose` modules
 
-## Подключение можно осуществить двумя способами:
-1) Подключив зависимость от репозитория `GitHubPackages`
-2) Локально развернуть репозиторий с артефактами нужной версии
+## There are two ways to add the library:
+1) By including the dependency on the `GitHubPackages` repository
+2) Locally deploy a repository with artifacts of the desired version
 
-### Подключение репозитория GitHubPackages
-Этот способ предпочтителен для подключения релизных версий библиотеки
+### GitHubPackages
+This method is preferred for connecting release versions of the library
 <details>
-    <summary>Инструкция</summary>
+    <summary>Details</summary>
 
-1. Зайти в аккаунт на Github и сгенерировать токен https://github.com/settings/tokens (из доступов выбрать `read:packages`)
-2. Добавить в файл `local.properties` логин от Github и сгенерированный токен (без кавычек):
+1. Log in to your Github account and generate a token https://github.com/settings/tokens (choose `read:packages` from access)
+2. Add the login from Github and the generated token (without quotes) to the `local.properties` file:
 ```
 GITHUB_USERNAME=...
 GITHUB_TOKEN=...
 ```
-3. Добавить зависимость от репозитория. Например это можно сделать в `settings.gradle` прописав путь к репозиторию + логин и токен Github-пользователя:
+3. Add repository dependency. For example, this can be done in `settings.gradle` by writing the path to the repository + login and token of the Github user:
 ```
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
@@ -52,7 +52,7 @@ dependencyResolutionManagement {
     }
 }
 ```
-4. Добавить необходимые зависимости в `build.gradle`. Релизные версии можно посмотреть [тут](https://github.com/admiral-team/admiralui-android/releases)
+4. Add required dependencies to `build.gradle`. Release versions can be viewed [here](https://github.com/admiral-team/admiralui-android/releases)
 ```
 dependencies {
     def admiralui_version = "4.1.0"
@@ -67,17 +67,17 @@ dependencies {
 ```
 </details>
 
-### Подключение локального репозитория MavenLocal
-Этот способ можно использовать для подключения develop версий библиотеки
+### Connecting with the MavenLocal repository
+This method can be used to include develop versions of a library
 <details>
-    <summary>Инструкция</summary>
+    <summary>Details</summary>
 
-1. Скачать репозиторий этого проекта и переключиться на develop ветку
-2. Собрать артефакты для локального репозитория. Для этого запустить в терминале студии команду
+1. Download the repository of this project and switch to the `develop` branch
+2. Publish artifacts for the local repository. To do this, run the command in the studio terminal
 ```
 ./gradlew publishToMavenLocal -PartifactIdSuffix="-develop"
 ```
-3. В проекте в котором необходимо подключить библиотеку добавить зависимость от локального репозитория `mavenLocal`. Файл `settings.gradle`:
+3. In the project in which you need to include the library, add a dependency on the local repository `mavenLocal`. `settings.gradle` file:
 ```
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
@@ -88,7 +88,7 @@ dependencyResolutionManagement {
     }
 }
 ```
-4. Добавить необходимые зависимости. У зависимостей develop сбороки есть суффикс `-develop` и версия всегда `0.0.0`
+4. Add required dependencies. Build dependencies have a `-develop` suffix and the version is always `0.0.0`
 ```
 dependencies {
     def admiralui_develop_version = "0.0.0"
@@ -101,7 +101,7 @@ dependencies {
 }
 
 ```
-**NB**: Следует учитывать что Gradle кэширует зависимости и если пересобрать артефакты для дев сборки, по умолчанию будут
-использоваться закешированные версии. Следует выполнить команду `./gradlew build --refresh-dependencies` или просто удалить папку
-с кешем для Gradle
+**NB**: Keep in mind that Gradle caches dependencies and if you rebuild artifacts for devs build, the default will be
+cached versions are used. You should run the command `./gradlew build --refresh-dependencies` or delete the folder
+with cache for Gradle
 </details>

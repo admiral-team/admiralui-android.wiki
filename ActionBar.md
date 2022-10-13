@@ -1,6 +1,6 @@
 ## class 
 
-A view object for present action bar.
+A view object for presenting an action bar.
 
 <img src="https://user-images.githubusercontent.com/100690555/192498611-60f8336b-38ac-4825-85bd-d0f495f9a0d4.svg"/>
 
@@ -18,7 +18,12 @@ lass ActionBar @JvmOverloads constructor(
 
 # Overview
 
-Swipe action can be displayed when an row on a table view swiped. The action can be displayed right and can be displayed with a custom tint color and a system image. You create a `ActionBarView` by providing an `actions` and `style`
+Swipe action can be set by the `ActionBarOnSwipeTouchListener`:
+```
+binding.titleCell.setOnTouchListener(
+           object : ActionBarOnSwipeTouchListener(binding.titleCell, binding.actionBar) {}
+       )
+```
 
 There is two available styles for ActionBarView:
 
@@ -46,6 +51,7 @@ And in the code you need to initialize items:
 ```
 with(binding.actionBar) {
            initDefaultViews()
+
            // setting click listener to the first item.
            dots.setOnClickListener {
                showToast(getString(R.string.actionbar_more_clicked))
@@ -55,25 +61,7 @@ with(binding.actionBar) {
 
 You can also put your custom items to the view:
 ```
-    fun addItem(@DrawableRes icon: Int, onClickListener: OnClickListener? = null): ImageView {
-        val view = ImageView(context).apply {
-            background = drawable(R.drawable.admiral_bg_round_clickable)
-                ?.colored(ThemeManager.theme.palette.backgroundBasic)
-
-            setImageDrawable(drawable(icon))
-
-            val padding = pixels(R.dimen.module_x1)
-            setPadding(padding, padding, padding, padding)
-
-            isClickable = true
-            isFocusable = true
-
-            setOnClickListener(onClickListener)
-        }
-
-        addView(view)
-        return view
-    }
+fun addItem(@DrawableRes icon: Int, onClickListener: OnClickListener? = null): ImageView 
 ```
 # Configure a `ActionBarView` - Secondary
 

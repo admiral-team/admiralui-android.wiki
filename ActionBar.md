@@ -1,4 +1,4 @@
-## Struct 
+## class 
 
 A view object for present action bar.
 
@@ -9,7 +9,11 @@ A view object for present action bar.
 # Declaration
 
 ```
-public struct ActionBarView: View
+lass ActionBar @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null,
+    defStyleAttr: Int = 0
+) : LinearLayout(context, attrs, defStyleAttr), ThemeObserver 
 ```
 
 # Overview
@@ -40,13 +44,13 @@ For configuration ActionBar Default you must create ActionItemBarAction for pres
 
 And in the code you need to initialize items:
 ```
- with(binding.actionBar) {
-            initDefaultViews()
-            // setting click listener to the first item.
-            dots.setOnClickListener {
-                showToast(getString(R.string.actionbar_more_clicked))
-            }
-        }
+with(binding.actionBar) {
+           initDefaultViews()
+           // setting click listener to the first item.
+           dots.setOnClickListener {
+               showToast(getString(R.string.actionbar_more_clicked))
+           }
+       }
 ```
 
 You can also put your custom items to the view:

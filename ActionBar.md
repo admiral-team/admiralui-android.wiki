@@ -25,7 +25,7 @@ binding.titleCell.setOnTouchListener(
        )
 ```
 
-There are two available styles for ActionBarView:
+There are two available styles for the ActionBarView:
 
 **Action Bar - Default:**
 

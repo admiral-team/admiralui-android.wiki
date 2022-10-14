@@ -18,7 +18,7 @@ class ActionBar @JvmOverloads constructor(
 
 # Overview
 
-Swipe action can be set by the `ActionBarOnSwipeTouchListener`:
+For swiping effect it must be placed under the view with will be animated. Swipe action can be set by the `ActionBarOnSwipeTouchListener`:
 ```
 binding.titleCell.setOnTouchListener(
            object : ActionBarOnSwipeTouchListener(binding.titleCell, binding.actionBar) {}
@@ -38,8 +38,7 @@ There are two available styles for the ActionBarView:
 
 # Configure a `ActionBarView` - Default
 
-For configuration ActionBar Default you must create ActionItemBarAction for presenting in Action bar. After you can configure Action bar with passed actions and `.default` style.
-
+For configuration ActionBar Default you must create ActionBar via xml or programmatically.
 ```
  <com.admiral.uikit.components.actionbar.ActionBar
                 android:id="@+id/actionBar"
@@ -65,26 +64,28 @@ fun addItem(@DrawableRes icon: Int, onClickListener: OnClickListener? = null): I
 ```
 # Configure a `ActionBarView` - Secondary
 
-For configuration ActionBar Secondary you must create ActionItemBarAction for presenting in Action bar. After you can configure Action bar with passed actions and `.secondary` style.
+For configuration ActionBar Default you must create ActionBar via xml or programmatically.
 
 ```
-let actions = [
-   ActionItemBarAction(
-     image: Image(uiImage: Asset.ActionBar.union.image),
-     imageStyle: .success,
-     style: .secondary,
-     text: "Text",
-     handler: {}
-   ),
-   ActionItemBarAction(
-     image: Image(uiImage: Asset.ActionBar.shape.image),
-     imageStyle: .attention,
-     style: .secondary,
-     text: "Text",
-     handler: {}
-   )
-]
-ActionBarView(actions: actions, style: .secondary)
+    <com.admiral.uikit.components.actionbar.ActionBarSecondary
+                android:id="@+id/actionBar2"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_gravity="end|center_vertical"
+                android:gravity="center_vertical" />
+```
+And in the code you need to initialize items:
+```
+addAction(
+               icon = R.drawable.admiral_ic_email_outline,
+               description = getString(R.string.actionbar_email),
+               backgroundColorNormalEnabledPalette = ColorPaletteEnum.ELEMENT_ACCENT,
+               backgroundColorPressedPalette = ColorPaletteEnum.ELEMENT_ACCENT_PRESSED,
+               descriptionColorNormalEnabledPalette = ColorPaletteEnum.TEXT_STATIC_WHITE,
+               descriptionColorPressedPalette = ColorPaletteEnum.TEXT_STATIC_WHITE
+           ) {
+               showToast(getString(R.string.actionbar_email_clicked))
+           }
 ```
 
 ## Contribution

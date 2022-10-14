@@ -4,8 +4,6 @@ A view object for presenting an action bar.
 
 <img src="https://user-images.githubusercontent.com/100690555/192498611-60f8336b-38ac-4825-85bd-d0f495f9a0d4.svg"/>
 
-**
-
 # Declaration
 
 ```

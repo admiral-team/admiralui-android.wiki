@@ -16,7 +16,7 @@ class ActionBar @JvmOverloads constructor(
 
 # Overview
 
-For swiping effect it must be placed under the view with will be animated. Swipe action can be set by the `ActionBarOnSwipeTouchListener`:
+For swiping effect it must be placed under the view which will be animated. Swipe action can be set by the `ActionBarOnSwipeTouchListener`:
 ```
 binding.titleCell.setOnTouchListener(
            object : ActionBarOnSwipeTouchListener(binding.titleCell, binding.actionBar) {}

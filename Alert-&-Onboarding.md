@@ -1,6 +1,6 @@
 ## Alert & Onboarding 
 
-View for presenting important information. Pop-ups on top of content often include a short informative message, illustration, and action buttons.
+A view for presenting important information. Pop-ups on the top of the content often includes a short informative message, illustration, and action buttons.
 
 <table>
     <tr>

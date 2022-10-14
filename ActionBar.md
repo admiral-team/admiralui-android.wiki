@@ -36,7 +36,7 @@ There are two available styles for the ActionBarView:
 
 <img src="https://user-images.githubusercontent.com/100690555/192498920-4f05ab43-2f4c-481b-889a-6c5900de7a2f.svg"/>
 
-# Configure a `ActionBarView` - Default
+# Configure an `ActionBar` - Default
 
 For configuration ActionBar Default you must create ActionBar via xml or programmatically.
 ```
@@ -62,9 +62,9 @@ You can also put your custom items to the view:
 ```
 fun addItem(@DrawableRes icon: Int, onClickListener: OnClickListener? = null): ImageView 
 ```
-# Configure a `ActionBarView` - Secondary
+# Configure a `ActionBar` - Secondary
 
-For configuration ActionBar Default you must create ActionBar via xml or programmatically.
+For configuration ActionBar Default you must create com.admiral.uikit.components.actionbar.ActionBarSecondary via xml or programmatically.
 
 ```
     <com.admiral.uikit.components.actionbar.ActionBarSecondary

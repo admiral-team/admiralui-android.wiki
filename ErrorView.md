@@ -1,4 +1,4 @@
-## Struct 
+# Design 
 
 A view contains text label and link control.
 
@@ -9,7 +9,11 @@ A view contains text label and link control.
 # Declaration
 
 ```
-public struct ErrorView: View 
+class ErrorView @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null,
+    defStyleAttr: Int = 0
+) : LinearLayout(context, attrs, defStyleAttr), ThemeObserver
 ```
 
 # Overview
@@ -17,15 +21,22 @@ public struct ErrorView: View
 Error view serves for presenting important information about error.
 
 # Configure a Error view
-For configuration to error view need set text for text label and text for link button. You can also handle buttonAction by passing property in the initializer.
+We can create ErrorView via xml or programmatically. It's not necessary to set all the text to the parameters. If a text is null, the view just will be hidden.
 
 ```
-ErrorView(
-  text: "Text",
-  buttonTitle: "Title",
-  isLoadingButton: .constant(false)),
-  buttonAction: {}
-)
+<com.admiral.uikit.components.errorscreen.ErrorView
+    android:id="@+id/errorView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:admiralButtonText="@string/pop_up_example_button"
+    app:admiralTitleText="@string/lorem_ipsum" />
+```
+
+For setting action to the button you need to set it programmatically:
+```
+binding.errorView.button.setOnClickListener {
+            navigationViewModel.close()
+        }
 ```
 
 ## Contribution

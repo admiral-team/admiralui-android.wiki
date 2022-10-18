@@ -18,9 +18,10 @@ class ZeroScreen @JvmOverloads constructor(
 # Overview
 
 Zero screen view serves in case when there is no information. For example, user choices filter parameters. If the result of filtering is empty you can show this screen.
-If you don't pass information to some view, it will be hidden.
 
 # Configure a `ZeroScreenView `
+
+For configuration to zero screen view, you need set image, title, subtitle and text for the button. If you don't pass information to some view, it will be hidden.
 ```
     <com.admiral.uikit.components.zeroscreen.ZeroScreen
         android:id="@+id/zeroScreen"

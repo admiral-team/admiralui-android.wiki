@@ -1,6 +1,6 @@
 # Design 
 
-A view contains text label and link control.
+A view contains TextView Admiral' Button with a ghost style.
 
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193419311-f28048d2-126c-449f-8fbb-2ae54402f2fb.svg"/>
 

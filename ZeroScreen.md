@@ -1,10 +1,10 @@
+***
 ## Struct 
 
 The component is used to attract the user's attention as a message. A view with title, subtitle and image.
 
 <img width = "300" height = "600" src="https://user-images.githubusercontent.com/100690555/193043914-608ef43f-fcd3-43b0-a319-b0a467885f33.svg"/>
 
-***
 
 # Declaration
 

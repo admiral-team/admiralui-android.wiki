@@ -1,4 +1,4 @@
-## Struct 
+## Design 
 
 An object that displays an alert message.
 

@@ -17,7 +17,7 @@ class AlertDialog {
 
 # Overview
 
-Use this class to configure alert dialogs with the message that you want to display and the actions from which to choose.
+Use this class to configure alert dialogs with the content you wish. You can use admiral's xml layout `admiral_view_pop_up_dialog`.
 
 # Configure a `AlertView`
 

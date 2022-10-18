@@ -27,14 +27,14 @@ To configure put your xml layout into the builder.
 val dialog =
            AlertDialog.Builder(requireContext()).setContent(R.layout.admiral_view_pop_up_dialog).apply().dialog
 
-       val showBtn: Button = dialog.findViewById(R.id.buttonAction)
-       val cancelBtn: Button = dialog.findViewById(R.id.buttonAlternative)
-       showBtn.text = "main button"
-       cancelBtn.text = "cancel button"
-       showBtn.setOnClickListener {
-           dialog.hide()
-       }
-       dialog.show()
+val showBtn: Button = dialog.findViewById(R.id.buttonAction)
+val cancelBtn: Button = dialog.findViewById(R.id.buttonAlternative)
+showBtn.text = "main button"
+cancelBtn.text = "cancel button"
+showBtn.setOnClickListener {
+    dialog.hide()
+}
+dialog.show()
 ```
 
 ## Contribution

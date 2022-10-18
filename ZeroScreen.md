@@ -1,35 +1,44 @@
-***
-## Struct 
+# Design 
 
-The component is used to attract the user's attention as a message. A view with title, subtitle and image.
+The component is used to attract the user's attention as a message. A view contains image, title text, subtitle text and button.
 
-<img width = "300" height = "600" src="https://user-images.githubusercontent.com/100690555/193043914-608ef43f-fcd3-43b0-a319-b0a467885f33.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193419350-86446bc7-6948-4d56-b224-980d026b4373.svg"/>
 
 
 # Declaration
 
 ```
-public struct ZeroScreenView: View
+class ZeroScreen @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null,
+    defStyleAttr: Int = 0
+) : LinearLayout(context, attrs, defStyleAttr), ThemeObserver
 ```
 
 # Overview
 
-Pop-ups over content often include a short informative message, an illustration, and action buttons. In the library, the component is presented in several variants and several dimensions
-
-The component is often used for the welcome screens of the application and to introduce the user to the functionality. In the library, the component is presented in two versions, the difference of which lies in the design of the “Next” button. It is also possible to turn off any of the attributes in the layers and replace the illustration with any of the ones presented in the library.
+Zero screen view serves in case when there is no information. For example, user choices filter parameters. If the result of filtering is empty you can show this screen.
+If you don't pass information to some view, it will be hidden.
 
 # Configure a `ZeroScreenView `
 ```
-ZeroScreenView(
-  image: Image(uiImage: PrivateAsset.Custom.Informers.question.image),
-  title: "Title Center",
-  subtitle: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-  buttonTitle: "Ok",
-  buttonAction: {}
-)
+    <com.admiral.uikit.components.zeroscreen.ZeroScreen
+        android:id="@+id/zeroScreen"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/module_x23"
+        android:layout_marginBottom="@dimen/module_x9"
+        app:admiralButtonText="@string/pop_up_example_button"
+        app:admiralIcon="@drawable/admiral_ic_check_solid"
+        app:admiralSubtitleText="@string/lorem_ipsum"
+        app:admiralTitleText="@string/pop_up_example_title"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" />
 ```
 
-## Contribution
+# Contribution
 
 You can help us to find bugs or ask us to add features.
 - To start `issue` please use ready-made [templates](https://github.com/admiral-team/admiralui-ios/issues/new/choose).

@@ -9,27 +9,32 @@ An object that displays an alert message.
 # Declaration
 
 ```
-public struct AlertView: View 
+class AlertDialog {
+    class Builder(context: Context)
+}
+    
 ```
 
 # Overview
 
-Use this class to configure alerts and action buttons with the message that you want to display and the actions from which to choose.
+Use this class to configure alert dialogs with the message that you want to display and the actions from which to choose.
 
 # Configure a `AlertView`
 
-To configure AlertView pass title, image and message. 
+To configure put your xml layout into the builder. 
 
 ```
-AlertView(
-   image: Image(uiImage: Asset.Documents.Solid.accountDetailSolid.image),
-   title: "Заголовок в одну или две строки",
-   message: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-   buttonTitle: "Действие",
-   buttonAction: {},
-   additionalButtonTitle: "Альтернативное действие",
-   additionalButtonAction: {}
-)
+val dialog =
+           AlertDialog.Builder(requireContext()).setContent(R.layout.admiral_view_pop_up_dialog).apply().dialog
+
+       val showBtn: Button = dialog.findViewById(R.id.buttonAction)
+       val cancelBtn: Button = dialog.findViewById(R.id.buttonAlternative)
+       showBtn.text = "main button"
+       cancelBtn.text = "cancel button"
+       showBtn.setOnClickListener {
+           dialog.hide()
+       }
+       dialog.show()
 ```
 
 ## Contribution

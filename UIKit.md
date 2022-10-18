@@ -1,6 +1,6 @@
 ## Overview:
 
-`AdmiralSwiftUI` - the library that contains a number of visual components for android apps. 
+`AdmiralUI-Android` - the library that contains a number of visual components for android apps. 
 
 <table>
     <tr>

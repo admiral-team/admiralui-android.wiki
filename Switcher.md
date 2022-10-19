@@ -24,7 +24,7 @@ class Switcher @JvmOverloads constructor(
 
 A standard Material component with admiral's theming.
 
-## Configure a `SwitchListView`:
+## Configure a `Switcher`:
 ```
 <com.admiral.uikit.components.switcher.Switcher
     android:id="@+id/switchOn"
@@ -34,7 +34,7 @@ A standard Material component with admiral's theming.
     android:orientation="horizontal" />
 ```
 
-## Contribution
+# Contribution
 
 You can help us to find bugs or ask us to add features.
 - To start `issue` please use ready-made [templates](https://github.com/admiral-team/admiralui-ios/issues/new/choose).

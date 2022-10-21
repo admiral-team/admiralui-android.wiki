@@ -4,12 +4,15 @@ A view contains only text in bubble view with arrow.
 
 <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225894-fd797635-8c75-412a-9558-885d01581738.svg"/>
 
-***
 
 # Declaration
 
 ```
-public struct CustomSwitch: View
+class InformerSmall @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null,
+    defStyleAttr: Int = 0
+) : ConstraintLayout(context, attrs, defStyleAttr), ThemeObserver
 ```
 
 # Overview
@@ -19,45 +22,25 @@ Informer is a component that used to show additional information.
 # Configure a Small Informer View
 
 ```
-SmallInformer(
- title: .constant("Text")
-)
+<com.admiral.uikit.components.informer.InformerSmall
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:admiralInfoText="@string/informers_example_text"
+    app:admiralInformerStyle="success"
+    app:admiralPointerBias="0.8" />
 ```
 
 ***
 
-Also you can set style background for small informer. For example, if you want show information with error we recommend use style _error_.
+Also you can set style background for the small informer. For example, if you want show information with error we recommend you to use admiral's error style.
 
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193605740-3137eed1-6acd-4aed-bbc8-81ae1ba6c531.svg"/>
 
 ```
-SmallInformer(
- style: .error
-)
+app:admiralInformerStyle="error"
 ```
 
-# Configure arrow in Small Informer View 
-Direction can be one of 4 types:
-```
-/// The arrow is at the top left
-case up
-/// The arrow is at the bottom left
-case down
-/// The arrow is at the top right
-case upRight
-/// The arrow is at the bottom right
-case downRight
-```
-
-If you want to set arrow in bottom right corner:
-
-```
-SmallInformer(
- arrowDirection: .bottom
-)
-```
-
-## Contribution
+# Contribution
 
 You can help us to find bugs or ask us to add features.
 - To start `issue` please use ready-made [templates](https://github.com/admiral-team/admiralui-ios/issues/new/choose).

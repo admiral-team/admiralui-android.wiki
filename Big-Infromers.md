@@ -39,7 +39,7 @@ Also you can set style background for big informer. For example, if you want sho
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193602796-b09448bc-82b7-44a4-94c4-37756c052c60.svg"/>
 
 ```
-`app:admiralInformerStyle="error"`
+app:admiralInformerStyle="error"
 ```
 
 # Contribution

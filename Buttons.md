@@ -5,7 +5,7 @@ A button consists of text or an icon (or both text and an icon) that communicate
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Primary-Button-SwiftUI">Primary Button</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/PrimaryButton">Primary Button</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191497614-b07831d3-2a24-4d5f-a3b5-3b9c142226c4.svg"/>
         </td>
         <td align="center" valign="top">

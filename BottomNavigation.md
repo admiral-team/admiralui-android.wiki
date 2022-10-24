@@ -3,52 +3,72 @@ Represents a standard bottom navigation bar for application. It is an implementa
 
   <img width = "450" height = "150" src="https://user-images.githubusercontent.com/100690555/190435516-be1923e0-2327-4346-9f2d-b45fd8fee2da.svg"/>
 
-## Code
+# Code
 ```
-@State private var toolbarType: ToolBarType = .vertical
-@State private var selectedIndex: Int
-private var items: [ToolBarItem] = [
- ToolBarItem(
-            title: "Pay",
-            image: Image("Your image"),
-            badgeStyle: .value(3))
-]
-
-ToolBar(
-         items: $sliceItemArray,
-         type: $toolbarType,
-         selectedIndex: $selectedIndex,
-         onTap: { index in
-             print(index)
-         }
-)
+    <com.admiral.uikit.components.navigation.BottomNavigation
+        android:id="@+id/bottomNavigationView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:menu="@menu/bottom_navigation_menu" />
 ```
 
-You can create a button with ToolBar specifying the following parameters in init:
+The @menu/bottom_navigation_menu resource should point to a file named bottom_navigation_menu.xml inside a menu resource directory:
 
 ```
-- items - array Items of ToolBar (ToolBarItem)
-- type - type of ToolBar items horizontal or vertical, vertical by default
-- onTap - the callback action by tapping the button
-- isSelectable - defines ToolBar item behavior on tap: highllight or select
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/mainMenuHome"
+        android:enabled="true"
+        android:icon="@drawable/admiral_ic_star_solid"
+        android:title="@string/main_menu_home"/>
+    <item
+        android:id="@+id/mainMenuInfo"
+        android:enabled="true"
+        android:icon="@drawable/admiral_ic_mobile_solid"
+        android:title="@string/main_menu_info"/>
+    <item
+        android:id="@+id/mainMenuFeedback"
+        android:enabled="true"
+        android:icon="@drawable/admiral_ic_comment_solid"
+        android:title="@string/main_menu_feedback"/>
+    <item
+        android:id="@+id/mainMenuSettings"
+        android:enabled="true"
+        android:icon="@drawable/admiral_ic_settings_solid"
+        android:title="@string/main_menu_settings"/>
+</menu>
 ```
 
-You can create a ToolBarItem by specifying the following parameters in the initializer
+Note:BottomNavigationView does not support more than 5 menu items.
+
+In code:
 ```
- - name - text for ToolBarItem
- - image - image for ToolBarItem
- - badgeStyle - сan be either empty or value (Int)
- - type - this parameter is responsible for the display style: `default`, error, success, attention
- - isEnabled - this parameter is responsible for enable or disable ToolBarItem
+ BottomNavigationView.OnNavigationItemSelectedListener { item ->
+    when(item.itemId) {
+        R.id.item1 -> {
+            // Respond to navigation item 1 click
+            true
+        }
+        R.id.item2 -> {
+            // Respond to navigation item 2 click
+            true
+        }
+        else -> false
+    }
+}
 ```
 
-## Live Example
-To run live demo with `ToolBar` open Xcode and run project with Example target. Then in the main page open Page -> ToolBar:
+# Adding badges
+Simply create Admiral Badge in your project and add it to the BottomNavigation via the function:
+```
+fun setBadge(position: Int, badge: Badge)
+```
 
-<img src = "https://user-images.githubusercontent.com/100690555/184542895-fe5b9387-b1e9-4cfe-a2f2-00362d627e74.png" width="400" height="700"/>
-<img src = "https://user-images.githubusercontent.com/100690555/184542845-9063a7c0-a358-44d5-9890-9e1c35e3b5ec.png" width="400" height="700"/>
-
-## Contribution
+# Contribution
 
 You can help us to find bugs or ask us to add features.
 - To start `issue` please use ready-made [templates](https://github.com/admiral-team/admiralui-ios/issues/new/choose).

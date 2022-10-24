@@ -5,7 +5,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/ActionBar">Action Bar</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/ActionBar">ActionBar</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225777-5b9f4e20-2a9e-4489-936b-b7052793fe92.svg"/>
         </td>
         <td align="center" valign="top">
@@ -17,7 +17,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190431651-f083457c-0b6b-4bf6-94c9-82a29139b8a2.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Bottom navigation</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/BottomNavigation">BottomNavigation</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435516-be1923e0-2327-4346-9f2d-b45fd8fee2da.svg"/>
         </td>
     </tr>

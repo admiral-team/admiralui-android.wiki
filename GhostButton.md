@@ -30,7 +30,7 @@ Ghost Button is transparent button with text. It is used in cases where the main
 # Display loader in Button
 Configure you button to view that shows that a task is in progress.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191677270-ecb68a04-81d2-4e92-8c58-707aaae737d5.svg"/>
+<img width = "400" height = "100" src="https://user-images.githubusercontent.com/8963238/191677270-ecb68a04-81d2-4e92-8c58-707aaae737d5.svg"/>
 
 ```
 app:admiralIsLoading="true"

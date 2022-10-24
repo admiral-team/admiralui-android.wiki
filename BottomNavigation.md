@@ -1,6 +1,8 @@
 # Design
 Represents a standard bottom navigation bar for application. It is an implementation of [material design bottom navigation](https://material.google.com/components/bottom-navigation.html).
 
+  <img width = "450" height = "150" src="https://user-images.githubusercontent.com/100690555/190435516-be1923e0-2327-4346-9f2d-b45fd8fee2da.svg"/>
+
 ## Code
 ```
 @State private var toolbarType: ToolBarType = .vertical

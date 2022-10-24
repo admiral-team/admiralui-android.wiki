@@ -1,6 +1,6 @@
 # Design 
 
-Interface presentation view controller that will be presented using the PanModal transition. 
+Dialog that shows data from layout. Fragment is shown with animation from bottom to top.
 
 <img width = "450" height = "300" src="https://user-images.githubusercontent.com/8963238/194644711-144b1372-9139-47a9-9a5e-70b54f9bb484.svg"/>
 

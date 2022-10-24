@@ -18,7 +18,7 @@ class Button @JvmOverloads constructor(
 
 # Overview
 
-Two Title Button Button is main type button with left and right text. It serves for presentation important action with left and right text. This type of button is brightly then other buttons.
+Two Title Ghost Button is transparent button with left and right text. It serves for presentation action with left and right text.
 
 # Configure a Two Title Button Button
 Configuration left and right text label in button.

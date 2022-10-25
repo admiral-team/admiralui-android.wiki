@@ -25,8 +25,8 @@ This component allows you to set the text from the left, right and enter edge an
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     app:admiralCellUnitType="leadingText"
-    app:admiralTextStyle="body1"
-    app:admiralTitleText="@string/cell_title" />
+    app:admiralText="@string/cell_title"
+    app:admiralTextStyle="body1" />
 ```
 
 # Contribution

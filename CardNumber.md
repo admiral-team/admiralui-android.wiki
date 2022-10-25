@@ -71,15 +71,14 @@ app:admiralIsError="false"
 app:enabled="false"
 ```
 
-# Configure a text field with text formatter
+# Configure icon click listener
 
 ```
-BankCardTextField(
-     value: .constant("Text"),
-     formatter: BlocFormatter(format: { value in
-         return "text" + value
-     }
-)
+onIconClickListener = object : TextField.OnIconClickListener {
+    override fun onClick() {
+        navigationViewModel.open(CameraScreen())
+    }
+}
 ```
 
 # Contribution

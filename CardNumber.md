@@ -33,7 +33,7 @@ Text field serves for entering bank card number. Text field contains input text,
     android:inputType="number"
     app:admiralIcon="@drawable/admiral_ic_password_outline"
     app:admiralTextAdditional="additional text" 
-    app:admiralTextFieldStyle="clipped"/>
+    app:admiralTextFieldStyle="clipped" />
 ```
 
 Text field may be in three state.

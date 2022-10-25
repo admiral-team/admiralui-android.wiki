@@ -74,10 +74,8 @@ app:enabled="false"
 # Configure icon click listener
 
 ```
-onIconClickListener = object : TextField.OnIconClickListener {
-    override fun onClick() {
-        navigationViewModel.open(CameraScreen())
-    }
+onIconClickListener = TextField.OnIconClickListener {
+    navigationViewModel.open(CameraScreen())
 }
 ```
 

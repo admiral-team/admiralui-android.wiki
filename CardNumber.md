@@ -45,9 +45,8 @@ The normal state of the field in which the user can edit textfield
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194311609-14bc7dd8-295c-49d4-9e2e-97e4ce44adc3.svg"/>
 
 ```
-BankCardTextField(
- state: .normal
-)
+app:admiralIsError="false"
+app:enabled="true"
 ```
 
 # Error
@@ -57,9 +56,8 @@ The error state is useful to show the user an error.
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194311875-721da1af-adb3-47f5-9272-3195865a9d69.svg"/>
 
 ```
-BankCardTextField(
- state: .error
-)
+app:admiralIsError="true"
+app:enabled="true"
 ```
 
 # Disabled
@@ -69,9 +67,8 @@ The disabled state disable user input and hide input text.
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194311994-9dc892d6-6f3b-42ab-aaf0-4f71bf39f5a7.svg"/>
 
 ```
-BankCardTextField(
- state: .disabled
-)
+app:admiralIsError="false"
+app:enabled="false"
 ```
 
 # Configure a text field with text formatter

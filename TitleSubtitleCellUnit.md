@@ -17,7 +17,7 @@ class TitleSubtitleCellUnit @JvmOverloads constructor(
 
 # Overview
 
-This component allows you to set the title and subtitle with line limit.
+This component allows you to set the title and subtitle.
 
 # Configure a `TitleSubtitleCellUnit`:
 ```

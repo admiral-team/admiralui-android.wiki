@@ -10,7 +10,7 @@ Conventionally, the component is divided into three parts: **Leading Elements**,
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Leading-Cell-SwiftUI">Leading</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/Leading-Cell-Unit">Leading</a></p>
             <img src="https://user-images.githubusercontent.com/100690555/193783093-c0f6f14e-2e35-4b89-bbdd-27b777ffaa79.svg"/>
         </td>
         <td align="center" valign="top">

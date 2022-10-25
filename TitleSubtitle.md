@@ -29,7 +29,7 @@ This component allows you to set the title and subtitle with line limit.
     app:admiralTitleText="title text" />
 ```
 
-# Configure a `TitleSubtitleListView` with multiple lines:
+# Configure multiple lines:
 ```
     app:admiralTitleMaxLines="10"
 ```

@@ -34,7 +34,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436294-5567e189-cd3b-4b7f-ae24-6d4a1140b77b.svg"/>
         </td>
         <td height = "140" align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CardNumber-SwiftUI">CardNumber</a></br></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/CardNumber">CardNumber</a></br></p>
             </br>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190223123-b60d0f8a-59de-49c7-9d11-b3444c070b68.svg"/> 
          </td>

@@ -11,7 +11,7 @@ Conventionally, the component is divided into three parts: **Leading Elements**,
     <tr>
         <td align="center" valign="top" width = "200" height = "150" >
             <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/Leading-Cell-Unit">Leading</a></p>
-            <img src="https://user-images.githubusercontent.com/8963238/194649014-d0b2efb4-7bea-4a58-9a51-fd8d2772311f.svg"/>
+            <img width = "100" height = "75" src="https://user-images.githubusercontent.com/8963238/194649014-d0b2efb4-7bea-4a58-9a51-fd8d2772311f.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/Center-Cell-Unit">Center</a></p>

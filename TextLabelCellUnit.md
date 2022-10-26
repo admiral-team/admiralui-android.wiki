@@ -1,6 +1,6 @@
 # Design 
 
-A view object with background view and text view.
+A view object with a background view and a text.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/194769776-4b278143-fddb-4927-af4e-8cbcf94d6e66.svg"/>
 
@@ -15,16 +15,13 @@ class LabelCellUnit @JvmOverloads constructor(
 ) : ConstraintLayout(context, attrs, defStyleAttr), CellUnit
 ```
 
-# Overview
-
-A view object with a background view and a text.
 
 # Configure an `TextLabelCellUnit`:
 ```
 <com.admiral.uikit.components.cell.unit.TextLabelCellUnit
     android:layout_width="44dp"
     android:layout_height="44dp"
-    app:admiralText="IN" />
+    app:admiralText="TT" />
 ```
 
 # Contribution

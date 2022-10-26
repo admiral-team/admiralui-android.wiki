@@ -19,7 +19,7 @@ class CardCellUnit @JvmOverloads constructor(
 
 A view object with card image view.
 
-# Configure a `ImageCardListView`:
+# Configure a `CardCellUnit`:
 ```
 <com.admiral.uikit.components.cell.unit.CardCellUnit
     android:layout_width="wrap_content"

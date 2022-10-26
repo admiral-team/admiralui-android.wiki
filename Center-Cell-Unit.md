@@ -1,4 +1,4 @@
-# Leading cell components
+# Center cell components
 
 <table>
     <tr>

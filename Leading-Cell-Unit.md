@@ -3,7 +3,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/IconCellUnit">IconCellUnit</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/IconCellUnit">IconCell</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194769746-52d296c6-518a-4d2f-813e-882e78815e1e.svg"/>
         </td>
         <td align="center" valign="top">

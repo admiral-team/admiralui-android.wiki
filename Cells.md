@@ -11,11 +11,11 @@ Conventionally, the component is divided into three parts: **Leading Elements**,
     <tr>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/Leading-Cell-Unit">Leading</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193783093-c0f6f14e-2e35-4b89-bbdd-27b777ffaa79.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/194649014-d0b2efb4-7bea-4a58-9a51-fd8d2772311f.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/LeadingCells">Center</a></p>
-             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/194649014-d0b2efb4-7bea-4a58-9a51-fd8d2772311f.svg"/>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/Center-Cell-Unit">Center</a></p>
+<img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193783093-c0f6f14e-2e35-4b89-bbdd-27b777ffaa79.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Trailing-Cells-SwiftUI">Trailing</a></p>

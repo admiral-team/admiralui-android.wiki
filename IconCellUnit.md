@@ -24,7 +24,6 @@ The cell with icon with a Drawable type.
 <com.admiral.uikit.components.cell.unit.IconCellUnit
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
-    app:admiralCellUnitType="trailing"
     app:admiralIcon="@drawable/admiral_ic_chevron_right_outline" />
 ```
 

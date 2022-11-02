@@ -30,6 +30,7 @@ The cell with icon with a Drawable type.
 ```
 Then you need to configure a badge in your activity or fragment:
 ```
+binding.sliderTabIcon.badge.isVisible = true
 binding.sliderTabIcon.badge.text = "6"
 ```
 

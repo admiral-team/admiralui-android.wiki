@@ -90,6 +90,35 @@ class BaseCell @JvmOverloads constructor(
 </com.admiral.uikit.components.cell.BaseCell>
 ```
 
+# Settings
+
+You can also set radius to your cell:
+<img width="709" alt="image" src="https://user-images.githubusercontent.com/20974161/199495849-340037c5-5d9d-40eb-bdec-3c308c7f1e87.png">
+
+```
+<com.admiral.uikit.components.cell.BaseCell
+    android:id="@+id/switchCell"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:admiralRadius="RADIUS_4"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingStart="@dimen/module_x4"
+    android:paddingEnd="@dimen/module_x4">
+```
+
+You can set any background color:
+```
+app:admiralBackgroundColorNormalEnabledPalette="backgroundAccent"
+```
+
+And you can set your views programmatically:
+```
+fun addViews(children: List<View>) {
+    children.forEach { super.addView(it) }
+    initViews()
+}
+```
 # Contribution
 
 You can help us to find bugs or ask us to add features.

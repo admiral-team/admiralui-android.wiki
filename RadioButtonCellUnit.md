@@ -22,7 +22,7 @@ class RadioButtonCellUnit @JvmOverloads constructor(
 
 The cell with a radio button.
 
-# Configure a `RadioButtonListView`:
+# Configure a `RadioButtonCellUnit`:
 ```
 <com.admiral.uikit.components.cell.unit.RadioButtonCellUnit
     android:layout_width="wrap_content"

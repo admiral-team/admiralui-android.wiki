@@ -23,7 +23,7 @@ Conventionally, the component is divided into three parts: **Leading Elements**,
         </td>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ActionCellView-SwiftUI">ActionBar Cell</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/ActionBar">ActionBar Cell</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193784431-96557892-f301-487a-9272-6b5d9c4023a4.svg"/>
         </td>
     </tr>

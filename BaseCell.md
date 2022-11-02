@@ -26,57 +26,71 @@ class BaseCell @JvmOverloads constructor(
 
 # Configure a `BaseCell` with center element:
 ```
- ListCell<EmptyView, SubtitleTitleListView, EmptyView>(
-     centerView: {
-         SubtitleTitleListView(
-             title: "Title",
-             subtitle: "Subtitle"
-         )
-     }
- )
+<com.admiral.uikit.components.cell.BaseCell
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.admiral.uikit.components.cell.unit.TitleCellUnit
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:admiralCellUnitType="leadingText"
+        app:admiralTitleText="@string/cell_title" />
+
+</com.admiral.uikit.components.cell.BaseCell>
 ```
 
 ## Configure a `ListCell` with center and trailing elements:
 ```
-ListCell(
-  centerView: { TitleListView(title: item.title) },
-  trailingView: { ArrowListView() }
-)
+<com.admiral.uikit.components.cell.BaseCell
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.admiral.uikit.components.cell.unit.TitleCellUnit
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:admiralCellUnitType="leadingText"
+        app:admiralTitleText="@string/cell_title" />
+
+    <com.admiral.uikit.components.cell.unit.IconCellUnit
+        android:id="@+id/iconTrailing"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:admiralCellUnitType="trailing"
+        app:admiralIcon="@drawable/admiral_ic_chevron_right_outline" />
+
+</com.admiral.uikit.components.cell.BaseCell>
 ```
 
-You can also control highlighting by adding **isHighlighted** property:
-
+## Configure a `BaseCell` with leading, center and trailing elements:
 ```
-ListCell(
-  centerView: { TitleListView(title: item.title) },
-  trailingView: { ArrowListView() },
-  isHighlighted: .constant(true)
-)
+<com.admiral.uikit.components.cell.BaseCell
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.admiral.uikit.components.cell.unit.TitleCellUnit
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:admiralCellUnitType="leadingText"
+        app:admiralTitleText="@string/cell_title" />
+
+    <com.admiral.uikit.components.cell.unit.IconCellUnit
+        android:id="@+id/iconTrailing"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/module_x2"
+        app:admiralCellUnitType="trailing"
+        app:admiralIcon="@drawable/admiral_ic_chevron_right_outline" />
+
+    <com.admiral.uikit.components.cell.unit.SwitcherCellUnit
+        android:id="@+id/swicherCellUnit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:admiralCellUnitType="trailing" />
+
+</com.admiral.uikit.components.cell.BaseCell>
 ```
 
-## Configure a `ListCell` with leading, center and trailing elements:
-```
-ListCell(
-   leadingView: { ImageCardListView(cardImage: Image(uiImage: Asset.Card.rnb.image)) },
-   centerView: { TitleListView(title: "Title") },
-   trailingView: { IconListView(image: Image(uiImage: Asset.Card.rnb.image)) }
-)
-```
-
-You can also mark cell as selected by adding **isSelected** property:
-
-```
-ListCell(
-   leadingView: { ImageCardListView(cardImage: Image(uiImage: Asset.Card.rnb.image)) },
-   centerView: { TitleListView(title: "Title") },
-   trailingView: { IconListView(image: Image(uiImage: Asset.Card.rnb.image)) },
-   isSelected: .constant(false)
-)
-```
-
-## 
-
-## Contribution
+# Contribution
 
 You can help us to find bugs or ask us to add features.
 - To start `issue` please use ready-made [templates](https://github.com/admiral-team/admiralui-ios/issues/new/choose).

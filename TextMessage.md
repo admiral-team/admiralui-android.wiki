@@ -41,13 +41,17 @@ app:admiralMessageStatus="read"
 
 You can set is the message is incoming or outgoing:
 ```
-app:admiralIsOutgoing="true"
+app:admiralIsOutgoing="false"
 ```
+<img width="180" alt="image" src="https://user-images.githubusercontent.com/20974161/199510668-f61ffa5a-f043-47c2-99e8-139448149a59.png">
+
 
 If the message is the last in the list, you can set it as a parameter:
 ```
 app:admiralIsLast="true"
 ```
+<img width="185" alt="image" src="https://user-images.githubusercontent.com/20974161/199510763-e0ec600a-f43b-45d8-8d3b-4e91cdd235bb.png">
+
 
 # Contribution
 

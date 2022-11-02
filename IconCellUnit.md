@@ -19,7 +19,7 @@ class IconCellUnit @JvmOverloads constructor(
 
 The cell with icon with a Drawable type.
 
-# Configure a `IconCellUnit`:
+# Configure an `IconCellUnit`:
 ```
 <com.admiral.uikit.components.cell.unit.IconCellUnit
     android:layout_width="wrap_content"

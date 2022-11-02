@@ -29,11 +29,11 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193810489-94d18777-b77f-4d94-9e07-f6ef3334d821.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/RadioButtonCellUnit">RadioButtonCellUnit </a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/RadioButtonCellUnit">RadioButtonCellUnit</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193810643-fe112954-9b39-4f84-b8c1-2ae0c11f94cf.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/SwitchListView-SwiftUI">SwitchListView</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/SwitcherCellUnit">SwitcherCellUnit</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193810748-9f585618-dc9f-4bb9-9bca-3d93a2759d2c.svg"/>
         </td>
     </tr>

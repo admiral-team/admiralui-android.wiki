@@ -23,7 +23,7 @@ Conventionally, the component is divided into three parts: **Leading Elements**,
         </td>
         </td>
        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ListCell-SwiftUI">BaseCell</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/Trailing">BaseCell</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193783754-f4f8fd40-6bd4-4ffc-806f-e963fd4868d1.svg"/>
     </tr>
 </table>

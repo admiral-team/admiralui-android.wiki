@@ -1,28 +1,30 @@
-## Class 
+# Design 
 
-A view that displays leading, trailing and image views
+A view that holds displays leading, trailing and center CellUnit views.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/193783754-f4f8fd40-6bd4-4ffc-806f-e963fd4868d1.svg"/>
-
-***
 
 # Declaration
 
 ```
-public struct ListCell<L, C, T>: ListViewCell where L: View , C: View, T: View
+class BaseCell @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null,
+    defStyleAttr: Int = 0
+) : ConstraintLayout(context, attrs, defStyleAttr)
 ```
 
 # Overview
 
-`ListCell` allows you to dynamically build cells by leading, center and trailing rules. 
+`BaseCell ` allows you to dynamically build cells by leading, center and trailing rules. 
 
 
-## Live example
+# Live example
 
 <img width = "420" height = "450" src="https://user-images.githubusercontent.com/100690555/193827718-d481ae24-134b-4075-88d5-63fecf74f8d8.png"/>
 
 
-## Configure a `ListCell` with center element:
+# Configure a `BaseCell` with center element:
 ```
  ListCell<EmptyView, SubtitleTitleListView, EmptyView>(
      centerView: {

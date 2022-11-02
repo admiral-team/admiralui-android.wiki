@@ -2,7 +2,7 @@
 
 A view object with image view.
 
-<img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/193809649-af50acec-6a46-4494-9806-031ef56200ac.svg"/>
+<img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/193809779-b37fa3b5-d4ea-4573-865e-ee82822d3c29.svg"/>
 
 
 # Declaration
@@ -30,7 +30,7 @@ The cell with icon with a Drawable type.
 ```
 Then you need to configure a badge in your activity or fragment:
 ```
-binding.sliderTabIcon.badge.text = "5"
+binding.sliderTabIcon.badge.text = "6"
 ```
 
 # Contribution

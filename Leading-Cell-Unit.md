@@ -3,19 +3,19 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/IconCellUnit">IconCell</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/IconCellUnit">IconCellUnit</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194769746-52d296c6-518a-4d2f-813e-882e78815e1e.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/IconBackgroundCellUnit">IconBackground</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/IconBackgroundCellUnit">IconBackgroundCellUnit</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194769756-e1506b88-3913-4fc8-b8ef-734788dc1f6b.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/CardCellUnit">ImageCard</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/CardCellUnit">CardCellUnit</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194769765-762859d6-6ac4-4fae-a033-b50f582f1413.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/TextLabelCellUnit">TextLabel</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/TextLabelCellUnit">TextLabelCellUnit</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194769776-4b278143-fddb-4927-af4e-8cbcf94d6e66.svg"/>
         </td>
     </tr>

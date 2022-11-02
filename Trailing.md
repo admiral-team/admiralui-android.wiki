@@ -3,15 +3,15 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/IconCellUnit-with-arrow-icon">IconCell with arrow</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/IconCellUnit-with-arrow-icon">IconCell with an arrow</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193809649-af50acec-6a46-4494-9806-031ef56200ac.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/IconCellUnit-with-badge">IconCell with badge</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/IconCellUnit-with-badge">IconCell with a badge</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193809779-b37fa3b5-d4ea-4573-865e-ee82822d3c29.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CheckBoxListView-SwiftUI">CheckBoxListView</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/CheckboxCellUnit">CheckboxCellUnit</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193809942-f5ca8b1f-c9e5-40cb-a40e-26c9c79a9e0a.svg"/>
         </td>
         <td align="center" valign="top">

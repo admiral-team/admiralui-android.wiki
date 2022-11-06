@@ -4,7 +4,6 @@ A view object with switch control.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/193810748-9f585618-dc9f-4bb9-9bca-3d93a2759d2c.svg"/>
 
-***
 
 # Declaration
 
@@ -24,7 +23,7 @@ class Switcher @JvmOverloads constructor(
 
 A standard Material component with admiral's theming.
 
-## Configure a `Switcher`:
+# Configure a `Switcher`:
 ```
 <com.admiral.uikit.components.switcher.Switcher
     android:id="@+id/switchOn"

@@ -1,15 +1,18 @@
-## Struct 
+# Design 
 
-A view that displays the input text view with send button and file handle button.
+A view that displays the textfield view with send button and file handle button.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/193514853-8a0741a3-d8ca-4dc0-baad-a503c690c1e1.svg"/>
 
-***
 
 # Declaration
 
 ```
-public struct ChatInput: View, AccessabilitySupportUIKit
+class Input @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null,
+    defStyleAttr: Int = 0
+) : ConstraintLayout(context, attrs, defStyleAttr), ThemeObserver
 ```
 
 # Overview
@@ -25,38 +28,36 @@ The component for typing a text message and sending message.
 Configure a chat input with default parameters:
 
 ```
- ChatInput(
-     .constant("Text"),
-     placeholder: "Введите сообщение",
-     tapSendButton: {},
-     tapFileButton: {},
-     isShowFileButton: true
-)
+<com.admiral.uikit.components.chat.Input
+    android:id="@+id/input"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:admiralIconStart="@drawable/admiral_ic_attach_file_outline" />
 ```
 
-***
+# Parameters
 
-Control an autocapitalizationType and autocorrectionType
-
+Click listeners:
 ```
-ChatInput(
-  autocapitalizationType: .none,
-  autocorrectionType: .default,
-)
+var onButtonClickListener: OnClickListener? = null
+
+var onIconClickListener: OnClickListener? = null
 ```
 
-***
-
-Set maximum number of lines and max height of chat input
-
+Texts:
 ```
-ChatInput(
-  maxHeight: 300,
-  maxNumberOfLines: 10,
-)
+app:admiralText="Text"
+app:admiralHintText="Hint"
 ```
 
-## Contribution
+Drawables:
+```
+app:admiralButtonIcon="@drawable/admiral_ic_agreed_solid"
+app:admiralIconStart="@drawable/admiral_ic_attach_file_outline"
+```
+
+
+# Contribution
 
 You can help us to find bugs or ask us to add features.
 - To start `issue` please use ready-made [templates](https://github.com/admiral-team/admiralui-ios/issues/new/choose).

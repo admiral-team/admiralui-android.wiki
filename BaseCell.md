@@ -39,7 +39,7 @@ class BaseCell @JvmOverloads constructor(
 </com.admiral.uikit.components.cell.BaseCell>
 ```
 
-## Configure a `ListCell` with center and trailing elements:
+# Configure a `BaseCell` with center and trailing elements:
 ```
 <com.admiral.uikit.components.cell.BaseCell
     android:layout_width="match_parent"
@@ -61,7 +61,7 @@ class BaseCell @JvmOverloads constructor(
 </com.admiral.uikit.components.cell.BaseCell>
 ```
 
-## Configure a `BaseCell` with leading, center and trailing elements:
+# Configure a `BaseCell` with leading, center and trailing elements:
 ```
 <com.admiral.uikit.components.cell.BaseCell
     android:layout_width="match_parent"
@@ -119,6 +119,7 @@ fun addViews(children: List<View>) {
     initViews()
 }
 ```
+
 # Contribution
 
 You can help us to find bugs or ask us to add features.

@@ -4,7 +4,6 @@ A view object with check box view.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/193809942-f5ca8b1f-c9e5-40cb-a40e-26c9c79a9e0a.svg"/>
 
-***
 
 # Declaration
 
@@ -23,7 +22,7 @@ class CheckboxCellUnit @JvmOverloads constructor(
 
 The cell with a check box view.
 
-## Configure a `CheckBoxListView`:
+# Configure a `CheckboxCellUnit`:
 ```
 <com.admiral.uikit.components.cell.unit.CheckboxCellUnit
     android:id="@+id/checkBoxCellUnit"

@@ -23,12 +23,8 @@ The number of visual components that can be used for chat
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UploadImageView-SwiftUI">Uploading Photo</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ImageMessage"> ImageMessage </a></p>
             <img width = "200" src="https://user-images.githubusercontent.com/100690555/193515087-936bfa5b-ade6-49c9-874a-cbc2c31b1b6f.svg"/>
-        </td>
-        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UploadingDocumentGrid-SwiftUI">File grid</a></p>
-            <img width = "200" src="https://user-images.githubusercontent.com/100690555/194317130-96f348b8-808d-4160-869f-87c5bd3fadb2.svg"/>
         </td>
     </tr>
 </table>

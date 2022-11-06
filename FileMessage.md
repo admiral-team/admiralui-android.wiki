@@ -46,6 +46,45 @@ binding.fileMessageOutgoing.addChatFileView(
 )
 ```
 
+# Parameters
+You can also set status of message (`NONE`, `LOAD`, `SENDING`, `SEND`, `READ`):
+
+```
+app:admiralMessageStatus="read"
+```
+
+You can set is the message is incoming or outgoing:
+```
+app:admiralIsOutgoing="false"
+```
+
+
+If the message is the last in the list, you can set it as a parameter:
+```
+app:admiralIsLast="true"
+```
+
+You can set to ChatFileView loading status:
+```
+var isLoading: Boolean = false
+```
+
+You have also access to it's Spinner and Icon views:
+```
+val loadingSpinner = SpinnerLoading(context)
+
+val iconBackgroundCellUnit = IconBackgroundCellUnit(context)
+```
+
+You can also set loader click listener:
+```
+ChatFileView(requireContext()).apply {
+    setLoaderClickListener {
+        print("on loader clicked")
+    }
+}
+```
+
 # Contribution
 
 You can help us to find bugs or ask us to add features.

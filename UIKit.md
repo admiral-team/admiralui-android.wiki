@@ -30,7 +30,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190205993-e9e0da2c-17fb-4841-8e09-ab94e926b527.svg"/>           
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Calendar-SwiftUI">Calendar</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/Calendar-Vertical">Calendar Vertical</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436294-5567e189-cd3b-4b7f-ae24-6d4a1140b77b.svg"/>
         </td>
         <td height = "140" align="center" valign="top">

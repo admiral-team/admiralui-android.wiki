@@ -26,10 +26,6 @@ Use a calendar view to show users specific dates that have additional informatio
 
 # Configure a vertical calendar view
 
-For configuration vertical calendar view need set type vertical in constructor, also set _CalendarDataSource_ and _CalendarDelegate_ delegates and after call method reload data.
-
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194425604-8ec3ea63-2574-4e58-bbcc-cf20779c9e64.svg"/>
-
 ```
 <com.admiral.uikit.components.calendar.vertical.VerticalCalendar
     android:layout_width="match_parent"

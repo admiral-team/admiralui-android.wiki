@@ -2,7 +2,8 @@
 
 A horizontal tab layout with polygon and InformerTabContent.
 
-<img width="332" alt="image" src="https://user-images.githubusercontent.com/20974161/200835099-94719aa4-38c0-444e-9b58-d5d1630c07e2.png">
+<img width="413" alt="image" src="https://user-images.githubusercontent.com/20974161/200836354-24392c00-4fb1-4db0-87c3-022cda95532f.png">
+
 
 
 # Declaration
@@ -21,7 +22,7 @@ The component is used to switch between two or three tabs with a InformerTabCont
 
 # Live example
 
-<img width = "400" height = "150" src="https://user-images.githubusercontent.com/8963238/195141061-6b9a5115-340e-4239-b9ef-34001d0ffe48.gif"/>
+<img width = "400" height = "150" src="https://user-images.githubusercontent.com/20974161/200836470-e3e81c85-b629-4bf9-8c45-145535db452c.mov"/>
 
 # Configure a Informer Tab
 

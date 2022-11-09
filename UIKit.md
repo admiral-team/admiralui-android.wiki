@@ -75,7 +75,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190215350-2fca3652-cc4f-4ed8-badf-c274ebc47229.svg" /> 
         </td>
         <td height = "140" align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/FeedbackInputControl-SwiftUI">Feedback</a></br></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/Feedback">Feedback</a></br></p>
             </br>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190223553-6959550c-c970-4510-bbf6-f8524893d259.svg"/> 
         <td align="center" valign="top">

@@ -22,7 +22,7 @@ The component is used to switch between two or three tabs with a InformerTabCont
 
 # Live example
 
-<img width = "400" height = "150" src="https://user-images.githubusercontent.com/20974161/200836470-e3e81c85-b629-4bf9-8c45-145535db452c.mov"/>
+<img width = "400" src="https://user-images.githubusercontent.com/20974161/200836470-e3e81c85-b629-4bf9-8c45-145535db452c.mov"/>
 
 # Configure a Informer Tab
 

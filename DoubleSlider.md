@@ -26,31 +26,33 @@ Component present a view with lower and upper thumb image with line of progress.
 # Configure a `DoubleSlider`
 
 ```
-DoubleSliderView(
-    valueFrom: .constant(1),
-    valueTo: .constant(100),
-    minValue: 1,
-    maxValue: 100,
-    segmentSize: .constant(.zero),
-    gestureChange: {}
-)
+<com.admiral.uikit.components.textfield.DoubleSlider
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:admiralTextAdditional="@string/text_fields_example_slider_additional"
+    app:admiralTextOptional="@string/text_fields_slider_optional_label" />
 ```
 
 # Tracking slider value changes
 
 ```
-@State private var sliderValueFrom = 0
-@State private var sliderValueTo = 50
+var valueFrom: Float = 0f
+var valueTo: Float = 0f
 
-DoubleSliderView(
-    valueFrom: $sliderValueFrom,
-    valueTo: $sliderValueTo,
-)
-.onChange(of: sliderValueFrom) { value in ...}
-.onChange(of: sliderValueTo) { value in ... }
+var values: List<Float>
+    set(value) {
+        binding.rangeSlider.values = value
+    }
+    get() = binding.rangeSlider.values
+
+var onChangeListener: OnValueChangeListener? = null
+    set(value) {
+        field = value
+        invalidateListener()
+    }
 ```
 
-## Contribution
+# Contribution
 
 You can help us to find bugs or ask us to add features.
 - To start `issue` please use ready-made [templates](https://github.com/admiral-team/admiralui-ios/issues/new/choose).

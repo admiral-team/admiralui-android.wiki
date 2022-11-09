@@ -2,7 +2,7 @@
 
 A view that display two movable circles that slide in over the slider. There are also two textfields for inputing values by keyboard.
 
-<img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/194554063-41bff33c-611a-4211-9003-6e3fec9c92a3.svg"/> 
+<img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190218873-70092b87-a1f8-427c-b9ed-5109ce5653f9.svg"/> 
 
 
 # Declaration
@@ -21,7 +21,7 @@ Component present a view with lower and upper thumb image with line of progress.
 
 # Live example
 
-<img width = "400" height = "50" src="https://user-images.githubusercontent.com/100690555/195093403-31e796d0-279c-42ef-803d-73ea9493ea50.gif"/> 
+<img width = "420" height = "720" src="https://user-images.githubusercontent.com/100690555/194043215-bc7c78af-badd-4c3e-bf00-14c3d429caa6.gif"/> 
 
 # Configure a `DoubleSlider`
 

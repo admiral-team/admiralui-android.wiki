@@ -17,8 +17,6 @@ class VerticalCalendar @JvmOverloads constructor(
 
 # Live example
 
-<img width = "400" height = "700" src="https://user-images.githubusercontent.com/100690555/194031722-2fb61b95-410b-403f-ae9a-9c97306d873e.gif"/>
-
 <img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195098027-30366ed5-9692-4bcb-b433-5b8ca8db8ff5.gif"/>
 
 

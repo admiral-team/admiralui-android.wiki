@@ -112,7 +112,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190431929-923ef705-997d-4bf2-9560-0b7b07560d6a.svg"/>
         </td>
         <td height = "140" align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/OTPTextField-SwiftUI">Login vs OTP</a></br></br></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/TextField-Clipped">Login vs OTP</a></br></br></p>
             </br>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190220586-a722bad1-e871-4634-b4ce-0d81a3fd6a52.svg"/> 
          </td>

@@ -130,7 +130,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Outline-Slider-Tab-SwiftUI">Outline Slider Tab</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/OutlineSliderTabs">Outline Slider Tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435347-da5f51f9-b24e-4600-bd01-ad75952faa90.svg"/>
         </td>
         <td align="center" valign="top">

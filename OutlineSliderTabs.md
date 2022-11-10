@@ -46,6 +46,20 @@ The component is a replacement of the tab layout. The tabs of the view consists 
 </com.admiral.uikit.components.tabs.OutlineSliderTabs>
 ```
 
+To set a Badge to the Tab just simply add to your xml
+```
+
+<com.admiral.uikit.components.tabs.OutlineSliderTab
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Three"
+    app:admiralIsBadgeEnabled="false"
+    app:admiralIsBadgeVisible="true"
+    app:admiralUnderlinePadding="2dp" />
+```
+
+If you want to make your tabs scrollable just wrap your OutlineSliderTabs into HorizontalScrollView.
+
 # Contribution
 
 You can help us to find bugs or ask us to add features.

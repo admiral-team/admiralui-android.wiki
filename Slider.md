@@ -44,7 +44,7 @@ Text field may be in four state.
 
 The normal state of the field in which the user can edit textfield
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194291896-fd4e8316-1f29-4977-a5e5-8b03ce39bcba.svg"/>
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/20974161/205362680-7b597a24-b4d9-4899-bbbf-5072dbead7cb.png">
 
 ```
 slider.apply {
@@ -57,7 +57,7 @@ slider.apply {
 
 The error state is useful to show the user an error.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194293014-8c9151a4-f5ca-4765-baef-55212fa514a3.svg"/>
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/20974161/205362750-3253e6c0-84f3-4e37-ba8c-845518edb1d0.png">
 
 ```
 slider.apply {
@@ -70,7 +70,7 @@ slider.apply {
 
 The disabled state disable user input and hide input text.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194293242-61ef667b-788e-4732-9ae3-3b0f7857949f.svg"/>
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/20974161/205362804-81a2666e-ff5d-4b94-a6d2-b96de3dd72a1.png">
 
 ```
 slider.apply {

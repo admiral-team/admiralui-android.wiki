@@ -83,8 +83,6 @@ slider.apply {
 
 You have an option to set a click listener to the icon placed at the right edge of the view.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194291896-fd4e8316-1f29-4977-a5e5-8b03ce39bcba.svg"/>
-
 ```
 fun setOnIconClickListener(onClickListener: OnClickListener) {
     binding.iconImageView.setOnClickListener(onClickListener)

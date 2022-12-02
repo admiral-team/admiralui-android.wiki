@@ -76,7 +76,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190223553-6959550c-c970-4510-bbf6-f8524893d259.svg"/> 
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/DoubleSlider">Double Slider</a></p>
-<img width="200" height = "150" alt="image" src="https://user-images.githubusercontent.com/20974161/205360110-da474385-b14e-4bc9-a029-bf0eefb1fdd3.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/20974161/205360110-da474385-b14e-4bc9-a029-bf0eefb1fdd3.png">
          </td>
          </td>
     </tr>

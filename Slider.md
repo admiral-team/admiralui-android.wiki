@@ -1,8 +1,8 @@
 # Design
 
-An object that displays an editable text area in your interface.
+An object that displays an editable text area and slider.
 
-<img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190206550-30e50efa-1673-4066-96d8-b333483c309d.svg" /> 
+<img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190215775-70b2327e-94bf-4de1-a955-486561e9e8a8.svg"/>  
 
 # Declaration
 
@@ -16,11 +16,12 @@ class Slider @JvmOverloads constructor(
 
 # Overview
 
-Text fields allow users to type text into an app. They are used to build forms, send messages, create search experiences, and more. In this recipe, explore how to create and style text fields. Text field contains input text, placeholder, input text, helper text or error message, right icon. Text fields allow users to type text into an app. They are used to build forms, send messages, create search experiences, and more. In this recipe, explore how to create and style text fields. Text field contains input text, placeholder, input text, helper text or error message, right view.
+An input field with a slider allows you to select a value from the indicated range by swiping or using manual input.
+Any text value (rubles, dollars, days, years, etc.) can be added to the range. In this case, the value is substituted only in the input field. The Input Range element can be used independently of the input field. Change the position of the slider: In the layers, select Change kerning, then in the text options change the Letter Spacing (Kerning) parameter
 
 # Live example
 
-<img width = "400" height = "250" src="https://user-images.githubusercontent.com/8963238/195122476-f1653d19-547e-4b31-8377-cba6b0a6f781.gif"/>
+<img width = "420" height = "720" src="https://user-images.githubusercontent.com/100690555/194521277-8d0b1e9e-777f-40f2-921f-f3ecce458726.gif"/> 
 
 # Configure a `Slider `
 

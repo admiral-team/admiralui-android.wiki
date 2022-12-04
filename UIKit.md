@@ -62,7 +62,6 @@
             <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/CurrencyCell">Currency</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194095198-d30b8825-b448-4b55-bc47-5f33b652dfbb.svg"/> 
          </td>
-    </tr>
 </table>
 <table>
     <tr>

@@ -158,7 +158,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190215775-70b2327e-94bf-4de1-a955-486561e9e8a8.svg"/> 
        </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/Spider">Spinner</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/Spinner">Spinner</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190431782-1fe31cec-7da3-47d6-a169-34d9612ac070.svg"/>
         </td>
     </tr>

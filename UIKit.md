@@ -64,7 +64,6 @@
          </td>
 </table>
 <table>
-    <tr>
          <td align="center" valign="top">
             <a href = "https://github.com/admiral-team/admiralui-android/wiki/DoubleTextField">Double Text Field</a><br/><br/>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190215350-2fca3652-cc4f-4ed8-badf-c274ebc47229.svg" /> 

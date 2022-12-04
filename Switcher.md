@@ -26,11 +26,9 @@ A standard Material component with admiral's theming.
 # Configure a `Switcher`:
 ```
 <com.admiral.uikit.components.switcher.Switcher
-    android:id="@+id/switchOn"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
-    android:checked="true"
-    android:orientation="horizontal" />
+    android:checked="true" />
 ```
 
 # Contribution

@@ -78,6 +78,11 @@
             <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/DoubleSlider">Double Slider</a></p>
             <img width="200" alt="image" src="https://user-images.githubusercontent.com/20974161/205360512-fb8958d7-59c1-4f15-9e77-be9c7ee78c24.png">
          </td>
+ <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/ToolBar">Toolbar</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436173-db43435f-53d5-4ed4-8ce4-fbb4165a0c72.svg"/>
+        </td>
+
     </tr>
 </table>
 <table>
@@ -177,6 +182,10 @@
             <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/Switcher">Switcher</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433637-76f3f4c6-2ef3-4597-bf7b-e60cb4896a91.svg"/>
         </td>
+  <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/UnderlineSliderTabs">Underline Tab</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435414-a01f6c58-c1da-4ee3-a11d-d0a0f185fb50.svg"/>
+        </td>
     </tr>
 </table>
 <table>
@@ -188,18 +197,6 @@
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/ToastNotification">Toast Notification</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428086-75d66931-6883-4496-8cbb-c52b0bae1956.svg"/>
-        </td>
-        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/ToolBar">Toolbar</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436173-db43435f-53d5-4ed4-8ce4-fbb4165a0c72.svg"/>
-        </td>
-    </tr>
-</table>
-<table>
-    <tr>
-        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-android/wiki/UnderlineSliderTabs">Underline Tab</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435414-a01f6c58-c1da-4ee3-a11d-d0a0f185fb50.svg"/>
         </td>
     </tr>
 </table>

@@ -1,5 +1,6 @@
 ### Get Started:
 - [Installation](https://github.com/admiral-team/admiralui-android/wiki/Download)
+- [Demo](https://install.appcenter.ms/orgs/admiral-digital-frameworks-app/apps/admiralui-android/distribution_groups/external%20testers)
 
 ### Documentation:
 - [UIKit](https://github.com/admiral-team/admiralui-android/wiki/UIKit) - The list of the ui components 
